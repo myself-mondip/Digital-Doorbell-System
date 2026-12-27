@@ -75,25 +75,12 @@ The system follows a simple input-processing-output mechanism.
 
 The circuit consists of an Arduino microcontroller interfaced with a push button, piezoelectric buzzer, and LED.
 
-| Component | Arduino Pin |
+| Component | Arduino PIN |
 |---|---|
-| Push Button | [Actual pin] |
-| Piezo Buzzer | [Actual pin] |
-| LED | [Actual pin] |
+| Push Button | [D2] |
+| Piezo Buzzer | [D9] |
+| LED | [D8] |
 
-*Refer to the circuit diagram for the complete wiring configuration.*
-
-## 📸 Project Preview
-
-### Circuit Diagram
-
-![Digital Doorbell Circuit](Circuit/circuit-diagram.png)
-
-### Simulation
-
-![Digital Doorbell Simulation](Images/project-simulation.png)
-
-*Screenshots of the actual working simulation should be added here.*
 
 ## 🧪 Testing & Verification
 
@@ -154,11 +141,9 @@ This project provides practical experience in:
 
 ## 🔗 Project Simulation
 
-**Simulation Platform:** [Wokwi / Tinkercad]
+**Simulation Platform:** Tinkercad
 
-**Simulation Link:** [Insert your actual simulation URL here]
-
-**Source Code:** [View Arduino Code](Code/Digital_Doorbell.ino)
+**Simulation Link:** https://www.tinkercad.com/things/c3HaL6mfdDS-digital-doorbell-system?sharecode=w-dgOAOuGuNYEM6nqKakAvStshAcmpcQ3rrG9aT3GX8
 
 ## 📋 Project Information
 
@@ -169,7 +154,7 @@ This project provides practical experience in:
 | Domain | Electronics & Embedded Systems |
 | Controller | Arduino |
 | Language | C/C++ |
-| Simulation | Wokwi / Tinkercad |
+| Simulation | Tinkercad |
 | License | MIT |
 
 ---
