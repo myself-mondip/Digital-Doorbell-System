@@ -103,9 +103,6 @@ Digital-Doorbell-System/
 ├── Code/
 │   └── Digital_Doorbell.ino
 │
-├── Circuit/
-│   └── circuit-diagram.png
-│
 ├── Images/
 │   └── project-simulation.png
 │
